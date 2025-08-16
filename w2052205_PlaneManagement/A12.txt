@@ -1,0 +1,8 @@
+Ticket Information
+Row: A
+Seat Number: 12
+Seat Price: £180.0
+Passenger Information:
+Name: Dulith
+Surname: Wanigarathna
+Email: dc@mail.com
